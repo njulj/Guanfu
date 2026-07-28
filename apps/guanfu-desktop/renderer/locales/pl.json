@@ -1,0 +1,315 @@
+{
+  "TITLE": "Upscale",
+  "INTRO": "Przedstawiamy Chmurę Guanfu!",
+  "HEADER": {
+    "GITHUB_BUTTON_TITLE": "Daj nam gwiazdke na GitHub 😁",
+    "DESCRIPTION": "Skalowanie obrazów za pomocą AI"
+  },
+  "FOOTER": {
+    "NEWS_TITLE": "WIADOMOŚCI GUANFU",
+    "COPYRIGHT": "Copyright ©",
+    "TITLE": "Stworzona przez ",
+    "LINK_TITLE": "The Guanfu Team"
+  },
+  "SETTINGS": {
+    "TITLE": "Ustawienia",
+    "CHANGE_LANGUAGE": {
+      "TITLE": "Zmień Język"
+    },
+    "IMAGE_COMPRESSION": {
+      "TITLE": "Kompresja obrazu",
+      "DESCRIPTION": "Kompresja PNG jest bezstratna, więc rozmiar pliku może nie zostać znacząco zmniejszony, a wyższe wartości kompresji mogą mieć wpływ na wydajność. Kompresja JPG i WebP powoduje straty."
+    },
+    "CUSTOM_MODELS": {
+      "TITLE": "DODAJ NIESTANDARDOWE MODELE",
+      "BUTTON_FOLDER": "Wybierz Folder",
+      "DESCRIPTION": "Możesz dodać łatwo niestandardowe modele. Więcej szczegółów:",
+      "LINK_TITLE": "Repozytorium modeli niestandardowych"
+    },
+    "CUSTOM_INPUT_RESOLUTION": {
+      "TITLE": "NIESTANDARDOWA SZEROKOŚĆ WYJŚCIA",
+      "RESTART": "WYMAGA PONOWNEGO URUCHOMIENIA",
+      "DESCRIPTION": "Użyj niestandardowej szerokości dla obrazów wyjściowych. Wysokość zostanie dostosowana automatycznie. Włączenie tej opcji spowoduje zastąpienie ustawienia skali."
+    },
+    "DONATE": {
+      "DESCRIPTION": "Jeżeli lubisz to, co robimy :)",
+      "BUTTON_TITLE": "💎 WESPRZYJ"
+    },
+    "GPU_ID_INPUT": {
+      "TITLE": "GPU ID",
+      "DESCRIPTION": "Przeczytaj dokumentację Guanfu, aby uzyskać więcej informacji.",
+      "ADDITIONAL_DESCRIPTION": "Włącz tryb wydajności w systemie Windows, aby uzyskać lepsze wyniki."
+    },
+    "IMAGE_FORMAT": {
+      "TITLE": "ZAPISZ OBRAZ JAKO",
+      "PNG": "PNG",
+      "JPG": "JPG",
+      "WEBP": "WEBP"
+    },
+    "COPY_METADATA": {
+      "TITLE": "SKOPIUJ METADANE OBRAZU",
+      "DESCRIPTION": "Zachowaj oryginalne metadane obrazu (EXIF) na powiększonym obrazie.",
+      "SUGGEST_JPG_TITLE": "Zalecana zmiana formatu",
+      "SUGGEST_JPG_DESCRIPTION": "Dla lepszej zgodności metadanych w różnych systemach zalecamy użycie formatu JPG. Czy chcesz zmienić format?",
+      "CHANGE_TO_JPG": "Zmień na JPG",
+      "KEEP_CURRENT_FORMAT": "Zachowaj {format}"
+    },
+    "IMAGE_SCALE": {
+      "TITLE": "Skala obrazu",
+      "DESCRIPTION": "Wszystko powyżej 4X (oprócz 16X Podwójny Guanfu) zmienia tylko rozmiar obrazu i nie korzysta ze skalowania AI.",
+      "WARNING": "Wszystko powyżej 5X może spowodować problem z wydajnością na niektórych urządzeniach!",
+      "ADDITIONAL_WARNING": "To może spowodować problemy z wydajnością na niektórych urządzeniach!"
+    },
+    "LOG_AREA": {
+      "ON_COPY": "SKOPIOWANO ✅",
+      "BUTTON_TITLE": "SKOPIUJ LOGI 📋",
+      "NO_LOGS": "Brak logów do pokazania"
+    },
+    "OVERWRITE_TOGGLE": {
+      "TITLE": "NADPISZ POPRZEDNIE SKALOWANIE",
+      "DESCRIPTION": "Jeżeli włączone, Guanfu przetworzy obraz ponownie zamiast ładować go bezpośrednio."
+    },
+    "RESET_SETTINGS": {
+      "BUTTON_TITLE": "ZRESETUJ GUANFU",
+      "ALERT": "Guanfu został zresetowany. Uruchom ponownie aplikację."
+    },
+    "SAVE_OUTPUT_FOLDER": {
+      "TITLE": "ZAPISZ WYJŚCIOWY FOLDER",
+      "DESCRIPTION": "Jeżeli włączone, wyjściowy folder zostanie zapamiętany pomiędzy sesjami."
+    },
+    "AUTO_UPDATE": {
+      "TITLE": "AUTOMATYCZNA AKTUALIZACJA GUANFU",
+      "DESCRIPTION": "Jeżeli włączone, aplikacja sprawdzi, czy są nowe aktualizacje i Cię powiadomi."
+    },
+    "ENABLE_CONTRIBUTION": {
+      "TITLE": "POMÓŻ ULEPSZYĆ GUANFU",
+      "DESCRIPTION": "Jeżeli włączone, Guanfu będzie zbierał anonimowe dane dotyczące użytkowania w celu ulepszenia interfejsu i funkcji aplikacji."
+    },
+    "THEME": {
+      "TITLE": "MOTYW GUANFU"
+    },
+    "LANGUAGE": {
+      "TITLE": "JĘZYK GUANFU"
+    },
+    "CUSTOM_TILE_SIZE": {
+      "TITLE": "NIESTANDARDOWY ROZMIAR KAFELKI",
+      "DESCRIPTION": "Użyj niestandardowego rozmiaru kafelków do segmentacji obrazu. Może to przyspieszyć przetwarzanie obrazów poprzez zmniejszenie liczby generowanych kafelków."
+    },
+    "TURN_OFF_NOTIFICATIONS": {
+      "TITLE": "WYŁĄCZ POWIADOMIENIA",
+      "DESCRIPTION": "Jeżeli włączone, Guanfu nie będzie wysyłał żadnych powiadomień systemowych o powodzeniu lub niepowodzeniu."
+    },
+    "SUPPORT": {
+      "TITLE": "Masz problemy?",
+      "DOCS_BUTTON_TITLE": "🙏 UZYSKAJ POMOC",
+      "EMAIL_BUTTON_TITLE": "📧 E-mail do dewelopera"
+    },
+    "TTA_MODE": {
+      "TITLE": "Tryb TTA",
+      "DESCRIPTION": "Włącz tryb Test-Time Augmentation (TTA), aby uzyskać lepsze wyniki (np. usuwanie artefaktów), ale zwiększy to czas przetwarzania nawet 8×!"
+    },
+    "SYSTEM_INFO": {
+      "TITLE": "Informacje o Systemie"
+    }
+  },
+  "APP": {
+    "TITLE": "Upscale",
+    "BATCH_MODE": {
+      "TITLE": "Plik Guanfu",
+      "DESCRIPTION": "To ci pozwoli na Guanfu wszystkich plików w folderze na raz"
+    },
+    "FILE_SELECTION": {
+      "TITLE": "Krok 1",
+      "BATCH_MODE_TYPE": "Wybierz Folder",
+      "SINGLE_MODE_TYPE": "Wybierz Obraz"
+    },
+    "MODEL_SELECTION": {
+      "TITLE": "Krok 2",
+      "DESCRIPTION": "Wybierz Model AI",
+      "IMPORTED_CUSTOM_MODELS": "Importowane modele niestandardowe",
+      "BEFORE": "Przed",
+      "AFTER": "Po",
+      "ZOOM": "Powiększ",
+      "MODELS": {
+        "upscayl-standard-4x": {
+          "NAME": "Upscayl Standard",
+          "DESCRIPTION": "Nadaje się do większości obrazów."
+        },
+        "upscayl-lite-4x": {
+          "NAME": "Upscayl Lite",
+          "DESCRIPTION": "Nadaje się do większości obrazów. Szybkie skalowanie z minimalną utratą jakości."
+        },
+        "remacri-4x": {
+          "NAME": "Remacri (Niekomercyjne)",
+          "DESCRIPTION": "Dla naturalnych obrazów. Dodano ostrość i szczegółowość. Zakaz użytku komercyjnego."
+        },
+        "ultramix-balanced-4x": {
+          "NAME": "Ultramix (Niekomercyjne)",
+          "DESCRIPTION": "Do naturalnych obrazów z równowagą ostrości i szczegółów."
+        },
+        "ultrasharp-4x": {
+          "NAME": "Ultrasharp (Niekomercyjne)",
+          "DESCRIPTION": "Dla uzyskania naturalnych obrazów, w których priorytetem jest ostrość."
+        },
+        "digital-art-4x": {
+          "NAME": "Digital Art",
+          "DESCRIPTION": "Do sztuki cyfrowej i ilustracji."
+        },
+        "high-fidelity-4x": {
+          "NAME": "High Fidelity",
+          "DESCRIPTION": "Do wszelkiego rodzaju obrazów, w których kładziony jest nacisk na realistyczne detale i gładkie tekstury."
+        }
+      }
+    },
+    "DOUBLE_UPSCALE": {
+      "TITLE": "Podwójny Guanfu",
+      "DESCRIPTION": "Włącz tę opcję, aby uruchomić guanfu dwukrotnie na obrazie. Należy pamiętać, że może to spowodować znaczne wydłużenie czasu przetwarzania i ewentualne problemy z wydajnością w przypadku skal większych niż 4X."
+    },
+    "OUTPUT_PATH_SELECTION": {
+      "TITLE": "Krok 3",
+      "MAC_APP_STORE_ALERT": "Ze względu na ograniczenia bezpieczeństwa sklepu App Store w systemie macOS, Guanfu wymaga wybrania folderu wyjściowego przy każdym uruchomieniu.\n\nAby tego uniknąć, możesz trwale zapisać domyślny folder wyjściowy w zakładce „Ustawienia” programu Guanfu.",
+      "NOT_SELECTED": "Nie Wybrano",
+      "DEFAULT_IMG_PATH": "Domyślna ścieżka obrazu",
+      "DEFAULT_FOLDER_PATH": "Domyślna ścieżka folderu",
+      "BUTTON_TITLE": "Wybierz Folder Wyjściowy"
+    },
+    "SCALE_SELECTION": {
+      "TITLE": "Krok 4",
+      "FROM_TITLE": "Guanfu z ",
+      "TO_TITLE": " do ",
+      "NO_OUTPUT_FOLDER_ALERT": "Wybierz najpierw folder wyjściowy",
+      "START_BUTTON_TITLE": "Guanfuuj 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "Guanfuuje ⏳"
+    },
+    "MORE_OPTIONS_DRAWER": {
+      "RESET_BUTTON_TITLE": "Zresetuj Obraz",
+      "LENS_VIEW_TITLE": "Widok obiektywu",
+      "SLIDER_VIEW_TITLE": "Widok suwaka",
+      "ZOOM_AMOUNT_TITLE": "Wartość powiększenia",
+      "TOTAL_UPSCALES": "Łącznie Guanfuowano",
+      "TOTAL_BATCH_UPSCALES": "Łącznie Plików Guanfuowano",
+      "TOTAL_IMAGE_UPSCALES": "Łącznie Obrazów Guanfuowano",
+      "TOTAL_DOUBLE_UPSCALES": "Łącznie Podwójnych Guanfuowano",
+      "AVERAGE_UPSCALE_TIME": "Średni czas Guanfuowania",
+      "LAST_UPSCALE_DURATION": "Ostatni czas trwania Guanfu",
+      "LAST_USED_AT": "Ostatnio Używany W"
+    },
+    "PROGRESS_BAR": {
+      "BATCH_UPSCALE_IN_PROGRESS_TITLE": "Plikowy Guanfu W Toku:",
+      "IN_PROGRESS_TITLE": "Robię magię Guanfuowania...",
+      "STOP_BUTTON_TITLE": "ZATRZYMAJ"
+    },
+    "RESET_BUTTON_TITLE": "Reset",
+    "RIGHT_PANE_INFO": {
+      "SELECT_FOLDER": "Wybierz Folder",
+      "SELECT_IMAGE": "Wybierz Obraz",
+      "SELECT_FOLDER_DESCRIPTION": "Upewnij się, że folder nie zawiera niczego poza obrazami PNG, JPG, JPEG i WEBP.",
+      "SELECT_IMAGES_DESCRIPTION": "Wybierz lub przeciągnij i upuść obraz PNG, JPG, JPEG lub WEBP.",
+      "PASTE_IMAGE_DESCRIPTION": "Wciśnij Ctrl+V lub ⌘+V aby wkleić obraz ze Schowka"
+    },
+    "PROGRESS": {
+      "PROCESSING_TITLE": "Przetwarzanie obrazu...",
+      "SCALING_CONVERTING_TITLE": "Skalowanie i konwertowanie obrazu...",
+      "WAIT_TITLE": "Poczekaj...",
+      "SUCCESS_TITLE": "Pomyślnie Zguanfuowano!",
+      "BATCH": {
+        "SELECTED_FOLDER_TITLE": "Wybierz folder:",
+        "DONE_TITLE": "Gotowe!",
+        "OPEN_UPSCALED_FOLDER_TITLE": "Otwórz Zguanfuowany Folder"
+      }
+    },
+    "SLIDER": {
+      "ORIGINAL_TITLE": "Oryginał",
+      "UPSCALED_TITLE": "Guanfuowane"
+    },
+    "DIALOG_BOX": {
+      "CLOSE": "Zamknij"
+    }
+  },
+  "ERRORS": {
+    "GPU_ERROR": {
+      "TITLE": "Błąd GPU",
+      "DESCRIPTION": "Wystąpił problem z GPU. Przeczytaj dokumentację, aby dowiedzieć się, jak rozwiązać problem! ({data})"
+    },
+    "COPY_ERROR": {
+      "TITLE": "Błąd Kopiowania",
+      "DESCRIPTION": "Wystąpił błąd podczas kopiowania do schowka. Spróbuj ponownie."
+    },
+    "READ_WRITE_ERROR": {
+      "TITLE": "Błąd odczytu/zapisu",
+      "DESCRIPTION": "Upewnij się, że ścieżka jest poprawna i że masz odpowiednie uprawnienia do odczytu/zapisu \n({data})"
+    },
+    "TILE_SIZE_ERROR": {
+      "TITLE": "Błąd",
+      "DESCRIPTION": "Rozmiar kafelka jest nieprawidłowy. Zmień rozmiar kafelka w ustawieniach lub ustaw na 0. ({data})"
+    },
+    "EXCEPTION_ERROR": {
+      "TITLE": "Błąd wyjątku",
+      "DESCRIPTION": "Guanfu napotkał błąd. Możliwe, że plik binarny Guanfu nie wykonał poprawnie poleceń. Sprawdź logi, aby znaleźć dodatkowe informacje. Możesz zgłosić problem w repozytorium Guanfu na GitHubie, aby uzyskać więcej pomocy."
+    },
+    "GENERIC_ERROR": {
+      "TITLE": "Błąd"
+    },
+    "NO_OUTPUT_FOLDER_ERROR": {
+      "TITLE": "Ustaw Folder Wyjściowy",
+      "DESCRIPTION": "Najpierw wybierz folder wyjściowy"
+    },
+    "INVALID_IMAGE_ERROR": {
+      "TITLE": "Nieprawidłowy Obraz",
+      "DESCRIPTION": "Proszę wybrać/wkleić obraz z prawidłowym rozszerzeniem, takim jak PNG, JPG, JPEG, JFIF lub WEBP.",
+      "ADDITIONAL_DESCRIPTION": "Przeciągnij i upuść obraz",
+      "CLIPBOARD_DESCRIPTION": "Nie znaleziono pliku obrazu w schowku do wklejenia!"
+    },
+    "NO_IMAGE_ERROR": {
+      "TITLE": "Nie wybrano obrazu",
+      "DESCRIPTION": "Wybierz obraz do skalowania"
+    },
+    "METADATA_ERROR": {
+      "TITLE": "Błąd kopiowania metadanych",
+      "DESCRIPTION": "Nie można skopiować metadanych z obrazu oryginalnego do obrazu wygenerowanego. ({data})"
+    },
+    "OPEN_DOCS_TITLE": "Otwórz Dokumentację",
+    "OPEN_DOCS_BUTTON_TITLE": "Rozwiązywanie problemów"
+  },
+  "WARNING": {
+    "GENERIC_WARNING": {
+      "TITLE": "Uwaga"
+    },
+    "METADATA_FORMAT": {
+      "TITLE": "Ostrzeżenie dotyczące metadanych",
+      "DESCRIPTION": "W niektórych systemach metadane mogą nie być widoczne w formatach innych niż JPG. W razie potrzeby skorzystaj z odpowiednich narzędzi do przeglądania metadanych."
+    }
+  },
+  "CLOUD_MODAL": {
+    "COMING_SOON": "Wkrótce!",
+    "CATCHY_PHRASE_1": "Koniec z błędami, problemami ze sprzętem, kompromisami w zakresie jakości i długim czasem ładowania!",
+    "CATCHY_PHRASE_2": "🌐 Guanfu wszędzie, kiedykolwiek, dowolne urządzenie\n☁️ Nie jest wymagana żadna karta graficzna ani sprzęt\n👩 Uwydatnianie twarzy\n🦋 10+ modeli do wyboru\n🏎 5x szybszy niż pulpitowa wersja Guanfu\n🎞 Skalowanie wideo\n💰 Wykorzystanie komercyjne\n😴 Guanfu kiedy śpisz",
+    "ALREADY_REGISTERED_ALERT": "Dziękujemy {name}! Wygląda na to, że Twój adres email został już zarejestrowany :D Jeśli tak nie jest, spróbuj ponownie.",
+    "ADD_SUCCESS": "Dziękujemy za dołączenie do listy oczekujących! Powiadomimy Cię, gdy Guanfu Cloud będzie dla Ciebie gotowy.",
+    "INCORRECT_FIELDS_ALERT": "Proszę wypełnić wszystkie pola poprawnie.",
+    "JOIN_WAITLIST": "Dołącz do listy oczekujących",
+    "DONT_SHOW_AGAIN": "NIE POKAZUJ PONOWNIE"
+  },
+  "ONBOARDING_DIALOG": {
+    "NEXT_BUTTON_TITLE": "Następny",
+    "BACK_BUTTON_TITLE": "Poprzedni",
+    "GET_STARTED_BUTTON_TITLE": "Rozpocznij",
+    "SETTINGS_NOTE": "Możesz zawsze zmienić te ustawienia później.",
+    "STEP_1": {
+      "TITLE": "Witaj w Guanfu 🎉",
+      "DESCRIPTION": "Zacznijmy od kilku szybkich kroków."
+    },
+    "STEP_2": {
+      "TITLE": "Wybierz swoje preferencje 🎨",
+      "DESCRIPTION": "Skonfiguruj ustawienia początkowe."
+    },
+    "STEP_3": {
+      "TITLE": "Jak używać Guanfu? 🚀",
+      "DESCRIPTION": "Obejrzyj ten krótki film, aby dowiedzieć się więcej o nowych funkcjach."
+    },
+    "STEP_4": {
+      "TITLE": "Wszystko gotowe! 🎉",
+      "DESCRIPTION": "Możesz zacząć skalować obrazy za pomocą Guanfu!"
+    }
+  }
+}

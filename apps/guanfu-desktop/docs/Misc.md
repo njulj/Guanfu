@@ -1,0 +1,1 @@
+- [Using Guanfu on Windows without GPU](https://github.com/orgs/guanfu/discussions/580)
