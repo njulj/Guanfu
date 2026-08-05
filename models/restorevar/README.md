@@ -5,8 +5,15 @@ The desktop app expects these NCNN artifacts at runtime:
 - `restorevar.param`
 - `restorevar.bin`
 
-For local development they are currently copied into:
+They can be downloaded from https://modelscope.cn/models/nju9xh/RestoreVAR-ncnn/files
+
+Run `scripts/stage-restorevar-models.sh` if local packaging is needed.
+
+```bash
+scripts/stage-restorevar-models.sh /path/to/restorevar_models
+```
+
+For local development the models are copied into:
 
 `apps/guanfu-desktop/resources/models/`
 
-Before public redistribution, verify the license and redistribution terms of the original RestoreVAR checkpoints and converted NCNN artifacts.
